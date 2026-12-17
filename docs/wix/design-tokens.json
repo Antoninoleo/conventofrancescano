@@ -1,0 +1,249 @@
+{
+  "version": "1.6",
+  "status": "Desktop master; templates A–G, contact and 404",
+  "color": {
+    "terracotta": {
+      "$type": "color",
+      "$value": "#A23C26"
+    },
+    "sage": {
+      "$type": "color",
+      "$value": "#55634F"
+    },
+    "olive": {
+      "$type": "color",
+      "$value": "#B0B5A7"
+    },
+    "stone": {
+      "$type": "color",
+      "$value": "#E1DED5"
+    },
+    "ivory": {
+      "$type": "color",
+      "$value": "#F8F7F3"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#343630"
+    }
+  },
+  "typography": {
+    "display": {
+      "fontFamily": "Instrument Serif",
+      "weight": 400,
+      "desktopPx": 96,
+      "mobilePx": 54,
+      "lineHeightMultiplier": 1.02
+    },
+    "h1": {
+      "fontFamily": "Instrument Serif",
+      "weight": 400,
+      "desktopPx": 72,
+      "mobilePx": 46,
+      "lineHeightMultiplier": 1.08
+    },
+    "h2": {
+      "fontFamily": "Instrument Serif",
+      "weight": 400,
+      "desktopPx": 52,
+      "mobilePx": 36,
+      "lineHeightMultiplier": 1.12
+    },
+    "h3": {
+      "fontFamily": "Instrument Serif",
+      "weight": 400,
+      "desktopPx": 36,
+      "mobilePx": 28,
+      "lineHeightMultiplier": 1.18
+    },
+    "h4": {
+      "fontFamily": "Instrument Serif",
+      "weight": 400,
+      "desktopPx": 26,
+      "mobilePx": 24,
+      "lineHeightMultiplier": 1.2
+    },
+    "body-large": {
+      "fontFamily": "Manrope",
+      "weight": 400,
+      "desktopPx": 19,
+      "mobilePx": 17,
+      "lineHeightMultiplier": 1.65
+    },
+    "body": {
+      "fontFamily": "Manrope",
+      "weight": 400,
+      "desktopPx": 16,
+      "mobilePx": 16,
+      "lineHeightMultiplier": 1.65
+    },
+    "navigation": {
+      "fontFamily": "Manrope",
+      "weight": 500,
+      "desktopPx": 14,
+      "mobilePx": 16,
+      "lineHeightMultiplier": 1.4
+    },
+    "button": {
+      "fontFamily": "Manrope",
+      "weight": 600,
+      "desktopPx": 13,
+      "mobilePx": 13,
+      "lineHeightMultiplier": 1.4
+    },
+    "eyebrow": {
+      "fontFamily": "Manrope",
+      "weight": 500,
+      "desktopPx": 11,
+      "mobilePx": 11,
+      "lineHeightMultiplier": 1.4
+    },
+    "caption": {
+      "fontFamily": "Manrope",
+      "weight": 400,
+      "desktopPx": 12,
+      "mobilePx": 12,
+      "lineHeightMultiplier": 1.5
+    }
+  },
+  "layout": {
+    "spacingPx": [
+      8,
+      16,
+      24,
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "framesPx": [
+      1440,
+      768,
+      390
+    ],
+    "columns": [
+      12,
+      8,
+      4
+    ],
+    "marginsPx": [
+      64,
+      32,
+      20
+    ],
+    "guttersPx": [
+      24,
+      24,
+      16
+    ],
+    "radiusPx": 0
+  },
+  "motionMs": {
+    "fast": 200,
+    "standard": 400
+  },
+  "surfaceRoles": {
+    "header": "terracotta",
+    "base": "ivory",
+    "recognition": "sage",
+    "rooms": "sage",
+    "pressStrip": "ivory",
+    "pressMastheads": "sage",
+    "experiences": "sage",
+    "roots": "terracotta",
+    "footer": "sage",
+    "auxiliary": [
+      "olive",
+      "stone"
+    ]
+  },
+  "desktopImplementation": {
+    "width": 1440,
+    "contentWidth": 1296,
+    "margin": 72,
+    "headerHeight": 174,
+    "subHeroHeight": 576,
+    "chapterGap": 96,
+    "roomListGap": 64,
+    "experienceGridGap": 32,
+    "roomMosaicHeight": 648,
+    "roomMosaicGap": 8,
+    "editorial": {
+      "fullBleed": 1440,
+      "wide": 1248,
+      "reading": 760,
+      "heroHeight": 576,
+      "bodySize": 18,
+      "bodyLineHeight": 1.75,
+      "moduleSpacing": [
+        48,
+        64,
+        96
+      ],
+      "imageGap": 24,
+      "captionSize": 12
+    }
+  },
+  "templatesV16": {
+    "F": {
+      "wide": 1296,
+      "gap": 72,
+      "archiveThumbnails": 5
+    },
+    "G": {
+      "heroHeight": 576,
+      "menuColumns": 2
+    },
+    "contact": {
+      "contentWidth": 1296,
+      "mapRatio": "3fr / 2fr, excluding 64px gap"
+    }
+  },
+  "mobileWireframe": {
+    "referenceWidth": 390,
+    "testWidths": [
+      360,
+      390,
+      430
+    ],
+    "breakpointMax": 760,
+    "headerHeight": 80,
+    "headerLogoAlignment": "viewport center",
+    "headerSideTrack": 88,
+    "headerSideTrackSmall": 84,
+    "headerBookingWidth": 88,
+    "headerBookingWidthSmall": 84,
+    "headerBookingHeight": 44,
+    "margin": 20,
+    "smallMargin": 16,
+    "smallBreakpoint": 365,
+    "gutter": 14,
+    "heroRatio": "3:4 homepage; 4:3 standard subpage",
+    "bodySize": 16,
+    "editorialBodySize": 17,
+    "h2": 36,
+    "h3": 28,
+    "ctaMinHeight": 44,
+    "photoSlots": "ratio specified in mobile.css",
+    "homepageHeroRatio": "3:4",
+    "homepageHeroHeight390": 520,
+    "homepageQuickNavigation": {
+      "columns": 2,
+      "labels": [
+        "Stay",
+        "Dining",
+        "Explore",
+        "Gallery"
+      ],
+      "gap": 10,
+      "tileRatio": "2.4:1",
+      "heading": 28,
+      "headingSmall": 25
+    },
+    "headerBookingFontSize": 11,
+    "pressMastheadArrows": false
+  },
+  "mobileHighFidelityVersion": "1.3",
+  "mobileHighFidelityStatus": "Approved portrait homepage and typography trial; press mastheads without arrows; inline SVG navigation arrows; illustrative photography and fallback fonts in renders"
+}

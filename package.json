@@ -8,6 +8,8 @@
   "scripts": {
     "postinstall": "wix sync-types",
     "dev": "wix dev",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "build:site": "rm -rf dist && cp -R site dist",
+    "preview:site": "npm run build:site && python3 -m http.server 8899 --directory dist"
   }
 }

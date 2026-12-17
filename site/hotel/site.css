@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap');
+
+/* Responsive fixes shared by the Make preview and the portable HTML export. */
+.hero { background: #353e31; }
+.hero-subtitle { font-size: 18px; }
+.photo:has(img.image-unavailable), .e-hero:has(img.image-unavailable),
+.g-hero:has(img.image-unavailable) { background: var(--stone); }
+.image-unavailable { object-fit: contain !important; }
+.hero .image-unavailable { display: none; }
+.hero:has(.image-unavailable)::after {
+  content: "Image unavailable";
+  position: absolute;
+  right: var(--margin);
+  bottom: 18px;
+  color: var(--ivory);
+  font-size: 14px;
+}
+
+.language, .dropdown a, .dropdown button, .text-link, .room-title,
+.footer-col a, .footer-col button, .footer-bottom button, .dialog-close {
+  min-height: 44px;
+}
+.footer-col a, .footer-col button { display: inline-flex; align-items: center; gap: 5px; }
+.text-link { border: 0; padding-bottom: 0; text-decoration: underline; text-underline-offset: 5px; }
+.carousel-controls button, .lightbox-caption button, .f-controls button { min-width: 44px; min-height: 44px; }
+.date-grid > label { min-width: 0; }
+.date-grid input { width: 100%; min-height: 44px; }
+.skip { color: var(--ink); }
+.btn { max-width: 100%; }
+
+@media (min-width: 761px) {
+  .head-right .btn br { display: none; }
+  .main-nav .nav-toggle { min-width: 44px; min-height: 44px; }
+  .main-nav .nav-group { gap: 0; }
+  .hero .hero-shade { background: linear-gradient(90deg, rgba(20, 25, 18, .65), rgba(20, 25, 18, .16)); }
+  .hero h1 { margin-bottom: 20px; }
+}
+
+@media (max-width: 760px) {
+  #main .hero h1 em { white-space: normal; }
+  #main .visual .tile:focus-visible { outline-offset: 2px; }
+  .room-caption { flex-wrap: wrap; }
+}
+
+@media (max-width: 365px) {
+  #main .hero h1 { font-size: clamp(32px, 11.6vw, 39px); }
+}

@@ -4,3 +4,6 @@ node_modules/
 .idea/
 .wix/
 jsconfig.json
+
+# static site build output (deployed to GitHub Pages)
+dist/
