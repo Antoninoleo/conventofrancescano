@@ -1,0 +1,7 @@
+(()=>{
+const menu=document.querySelector('#mobile-nav'), toggle=document.querySelector('.m-menu');
+function setMenu(open){menu.hidden=!open;toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close menu':'Open menu');document.body.classList.toggle('menu-open',open);if(!open)menu.querySelectorAll('.m-expand').forEach(b=>{b.setAttribute('aria-expanded','false');b.textContent='+';b.nextElementSibling.hidden=true})}
+// Make same-document hash routing explicit inside an embedded srcdoc viewer.
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#/"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();location.hash=a.getAttribute('href')},true);
+toggle.addEventListener('click',()=>setMenu(menu.hidden));menu.addEventListener('click',e=>{const b=e.target.closest('.m-expand');if(b){const open=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(open));b.textContent=open?'−':'+';b.nextElementSibling.hidden=!open;return}if(e.target.closest('a,button[data-open]'))setMenu(false)});document.querySelector('.head-right').addEventListener('click',()=>setMenu(false));window.addEventListener('hashchange',()=>setMenu(false));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){setMenu(false);toggle.focus()}});window.matchMedia('(min-width:761px)').addEventListener('change',()=>setMenu(false));
+})();
