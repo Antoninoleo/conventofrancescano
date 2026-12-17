@@ -1,5 +1,10 @@
-# Deploys the static Convento Francescano site (site/) to GitHub Pages.
-# The site is embedded in the Wix site via an HTML widget (iframe) — see docs/wix/embed.md.
+# Deploys the static Convento Francescano site (site/) to the gh-pages branch,
+# which GitHub Pages serves at https://Antoninoleo.github.io/conventofrancescano/.
+# That URL is what the Wix HTML-widget iframe points to — see docs/wix/embed.md.
+#
+# Branch-based (not actions/deploy-pages) because the account plan could not
+# create an Actions-managed Pages site. Every push to main that touches site/
+# rebuilds and force-pushes the built site to gh-pages.
 name: Deploy static site to GitHub Pages
 
 on:
@@ -11,9 +16,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages
@@ -21,26 +24,18 @@ concurrency:
 
 jobs:
   deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - uses: actions/configure-pages@v5
-        with:
-          # Enable GitHub Pages on first run (source = GitHub Actions).
-          enablement: true
 
       # The site is plain static HTML/CSS/JS with relative asset paths,
       # so "build" is just a copy of site/ into the deploy directory.
       - name: Build site
         run: rm -rf dist && cp -R site dist
 
-      - uses: actions/upload-pages-artifact@v3
+      - name: Deploy to gh-pages
+        uses: JamesIves/github-pages-deploy-action@v4
         with:
-          path: dist
-
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          branch: gh-pages
+          folder: dist
+          clean: true
