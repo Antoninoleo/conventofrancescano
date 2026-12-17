@@ -1,0 +1,43 @@
+# Deploys the static Convento Francescano site (site/) to GitHub Pages.
+# The site is embedded in the Wix site via an HTML widget (iframe) — see docs/wix/embed.md.
+name: Deploy static site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/configure-pages@v5
+
+      # The site is plain static HTML/CSS/JS with relative asset paths,
+      # so "build" is just a copy of site/ into the deploy directory.
+      - name: Build site
+        run: rm -rf dist && cp -R site dist
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
