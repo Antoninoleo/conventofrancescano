@@ -1,0 +1,115 @@
+﻿page,pageTitle,elementId,sectionKey,label,height1440,height768,height390,source,tag
+home,Homepage,cf01,home-01,hero,684,500,520,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf02,home-02,visual wrap,325,223,184,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf03,home-03,recognition,142,142,117,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf04,home-04,editorial wrap,522,535,661,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf05,home-05,editorial reverse wrap,522,459,635,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf06,home-06,rooms,722,529,692,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf07,home-07,press-strip,161,212,183,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf08,home-08,editorial wrap,522,459,635,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf09,home-09,experiences,670,507,1142,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf10,home-10,gallery wrap,424,314,405,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf11,home-11,roots,221,221,221,public/custom-elements/cf-section.js,cf-section
+home,Homepage,cf12,home-12,journal wrap,480,454,771,public/custom-elements/cf-section.js,cf-section
+heritage,The Convent,cf01,heritage-01,sub-hero,576,420,293,public/custom-elements/cf-section.js,cf-section
+heritage,The Convent,cf02,heritage-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+heritage,The Convent,cf03,heritage-03,wrap,1592,1412,1829,public/custom-elements/cf-section.js,cf-section
+heritage,The Convent,cf04,heritage-04,sub-cta,199,199,208,public/custom-elements/cf-section.js,cf-section
+heritage/history,History & Heritage,cf01,heritage-history-01,long-editorial,6480,5739,6008,public/custom-elements/cf-section.js,cf-section
+heritage/story,Our Story,cf01,heritage-story-01,long-editorial,2544,2350,2374,public/custom-elements/cf-section.js,cf-section
+heritage/architecture,Architecture & Spaces,cf01,heritage-architecture-01,sub-hero,576,420,293,public/custom-elements/cf-section.js,cf-section
+heritage/architecture,Architecture & Spaces,cf02,heritage-architecture-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+heritage/architecture,Architecture & Spaces,cf03,heritage-architecture-03,wrap,1592,967,1439,public/custom-elements/cf-section.js,cf-section
+stay,Rooms & Suites,cf01,stay-01,sub-hero,576,420,293,public/custom-elements/cf-section.js,cf-section
+stay,Rooms & Suites,cf02,stay-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+stay,Rooms & Suites,cf03,stay-03,wrap,2036,1713,2683,public/custom-elements/cf-section.js,cf-section
+stay,Rooms & Suites,cf04,stay-04,sub-cta,199,199,208,public/custom-elements/cf-section.js,cf-section
+stay/suite-dell-abate,Suite dell’Abate,cf01,stay-suite-dell-abate-01,room-mosaic,648,420,433,public/custom-elements/cf-section.js,cf-section
+stay/suite-dell-abate,Suite dell’Abate,cf02,stay-suite-dell-abate-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+stay/suite-dell-abate,Suite dell’Abate,cf03,stay-suite-dell-abate-03,room-detail wrap,425,482,512,public/custom-elements/cf-section.js,cf-section
+stay/suite-dell-abate,Suite dell’Abate,cf04,stay-suite-dell-abate-04,room-gallery wrap,520,349,297,public/custom-elements/cf-section.js,cf-section
+stay/suite-dell-abate,Suite dell’Abate,cf05,stay-suite-dell-abate-05,glance wrap,172,208,466,public/custom-elements/cf-section.js,cf-section
+stay/suite-dell-abate,Suite dell’Abate,cf06,stay-suite-dell-abate-06,room-booking wrap,265,265,188,public/custom-elements/cf-section.js,cf-section
+stay/junior-suite-del-priore,Junior Suite del Priore,cf01,stay-junior-suite-del-priore-01,room-mosaic,648,420,433,public/custom-elements/cf-section.js,cf-section
+stay/junior-suite-del-priore,Junior Suite del Priore,cf02,stay-junior-suite-del-priore-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+stay/junior-suite-del-priore,Junior Suite del Priore,cf03,stay-junior-suite-del-priore-03,room-detail wrap,425,482,503,public/custom-elements/cf-section.js,cf-section
+stay/junior-suite-del-priore,Junior Suite del Priore,cf04,stay-junior-suite-del-priore-04,room-gallery wrap,520,349,297,public/custom-elements/cf-section.js,cf-section
+stay/junior-suite-del-priore,Junior Suite del Priore,cf05,stay-junior-suite-del-priore-05,glance wrap,172,208,466,public/custom-elements/cf-section.js,cf-section
+stay/junior-suite-del-priore,Junior Suite del Priore,cf06,stay-junior-suite-del-priore-06,room-booking wrap,265,265,188,public/custom-elements/cf-section.js,cf-section
+stay/signature-affresco-room,Signature Affresco Room,cf01,stay-signature-affresco-room-01,room-mosaic,648,420,433,public/custom-elements/cf-section.js,cf-section
+stay/signature-affresco-room,Signature Affresco Room,cf02,stay-signature-affresco-room-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+stay/signature-affresco-room,Signature Affresco Room,cf03,stay-signature-affresco-room-03,room-detail wrap,425,482,503,public/custom-elements/cf-section.js,cf-section
+stay/signature-affresco-room,Signature Affresco Room,cf04,stay-signature-affresco-room-04,room-gallery wrap,520,349,297,public/custom-elements/cf-section.js,cf-section
+stay/signature-affresco-room,Signature Affresco Room,cf05,stay-signature-affresco-room-05,glance wrap,172,208,466,public/custom-elements/cf-section.js,cf-section
+stay/signature-affresco-room,Signature Affresco Room,cf06,stay-signature-affresco-room-06,room-booking wrap,265,265,188,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-rooms,Deluxe Rooms,cf01,stay-deluxe-rooms-01,room-mosaic,648,420,433,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-rooms,Deluxe Rooms,cf02,stay-deluxe-rooms-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-rooms,Deluxe Rooms,cf03,stay-deluxe-rooms-03,room-detail wrap,425,482,484,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-rooms,Deluxe Rooms,cf04,stay-deluxe-rooms-04,room-gallery wrap,520,349,297,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-rooms,Deluxe Rooms,cf05,stay-deluxe-rooms-05,glance wrap,172,208,466,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-rooms,Deluxe Rooms,cf06,stay-deluxe-rooms-06,room-booking wrap,265,265,188,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-campanaro,Deluxe Campanaro,cf01,stay-deluxe-campanaro-01,room-mosaic,648,420,433,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-campanaro,Deluxe Campanaro,cf02,stay-deluxe-campanaro-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-campanaro,Deluxe Campanaro,cf03,stay-deluxe-campanaro-03,room-detail wrap,425,482,456,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-campanaro,Deluxe Campanaro,cf04,stay-deluxe-campanaro-04,room-gallery wrap,520,349,297,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-campanaro,Deluxe Campanaro,cf05,stay-deluxe-campanaro-05,glance wrap,172,208,466,public/custom-elements/cf-section.js,cf-section
+stay/deluxe-campanaro,Deluxe Campanaro,cf06,stay-deluxe-campanaro-06,room-booking wrap,265,265,188,public/custom-elements/cf-section.js,cf-section
+dining,Dining,cf01,dining-01,sub-hero,576,420,293,public/custom-elements/cf-section.js,cf-section
+dining,Dining,cf02,dining-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+dining,Dining,cf03,dining-03,wrap,1061,729,1124,public/custom-elements/cf-section.js,cf-section
+dining/regola,REGOLA (Night),cf01,dining-regola-01,g-hero,576,576,293,public/custom-elements/cf-section.js,cf-section
+dining/regola,REGOLA (Night),cf02,dining-regola-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+dining/regola,REGOLA (Night),cf03,dining-regola-03,g-intro wrap,470,470,361,public/custom-elements/cf-section.js,cf-section
+dining/regola,REGOLA (Night),cf04,dining-regola-04,g-facts,142,175,123,public/custom-elements/cf-section.js,cf-section
+dining/regola,REGOLA (Night),cf05,dining-regola-05,wrap,2195,1565,1846,public/custom-elements/cf-section.js,cf-section
+dining/regola,REGOLA (Night),cf06,dining-regola-06,g-night-cta,289,283,276,public/custom-elements/cf-section.js,cf-section
+dining/orto,ORTO (Day),cf01,dining-orto-01,g-hero,576,576,293,public/custom-elements/cf-section.js,cf-section
+dining/orto,ORTO (Day),cf02,dining-orto-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+dining/orto,ORTO (Day),cf03,dining-orto-03,g-intro wrap,362,394,307,public/custom-elements/cf-section.js,cf-section
+dining/orto,ORTO (Day),cf04,dining-orto-04,g-facts,142,142,123,public/custom-elements/cf-section.js,cf-section
+dining/orto,ORTO (Day),cf05,dining-orto-05,wrap,1592,1044,1553,public/custom-elements/cf-section.js,cf-section
+dining/orto,ORTO (Day),cf06,dining-orto-06,sub-cta,178,178,172,public/custom-elements/cf-section.js,cf-section
+dining/orto,ORTO (Day),cf07,dining-orto-07,wrap g-cross,255,248,200,public/custom-elements/cf-section.js,cf-section
+experiences,Explore,cf01,experiences-01,sub-hero,576,420,293,public/custom-elements/cf-section.js,cf-section
+experiences,Explore,cf02,experiences-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+experiences,Explore,cf03,experiences-03,wrap,723,554,1186,public/custom-elements/cf-section.js,cf-section
+experiences,Explore,cf04,experiences-04,sub-cta,199,199,208,public/custom-elements/cf-section.js,cf-section
+experiences/curated,Curated Experiences,cf01,experiences-curated-01,sub-hero,576,420,293,public/custom-elements/cf-section.js,cf-section
+experiences/curated,Curated Experiences,cf02,experiences-curated-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+experiences/curated,Curated Experiences,cf03,experiences-curated-03,wrap,1482,1209,1329,public/custom-elements/cf-section.js,cf-section
+experiences/curated,Curated Experiences,cf04,experiences-curated-04,sub-cta,199,199,169,public/custom-elements/cf-section.js,cf-section
+experiences/discover-cilento,Discover Cilento,cf01,experiences-discover-cilento-01,long-editorial,6139,5406,6166,public/custom-elements/cf-section.js,cf-section
+experiences/wellbeing,Wellbeing,cf01,experiences-wellbeing-01,sub-hero,576,420,293,public/custom-elements/cf-section.js,cf-section
+experiences/wellbeing,Wellbeing,cf02,experiences-wellbeing-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+experiences/wellbeing,Wellbeing,cf03,experiences-wellbeing-03,wrap,1592,975,1413,public/custom-elements/cf-section.js,cf-section
+experiences/wellbeing,Wellbeing,cf04,experiences-wellbeing-04,sub-cta,199,199,169,public/custom-elements/cf-section.js,cf-section
+weddings,Weddings & Events,cf01,weddings-01,sub-hero,576,420,293,public/custom-elements/cf-section.js,cf-section
+weddings,Weddings & Events,cf02,weddings-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+weddings,Weddings & Events,cf03,weddings-03,wrap,1061,645,1003,public/custom-elements/cf-section.js,cf-section
+weddings,Weddings & Events,cf04,weddings-04,sub-cta,199,199,208,public/custom-elements/cf-section.js,cf-section
+gallery,Gallery,cf01,gallery-01,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+gallery,Gallery,cf02,gallery-02,wrap f-gallery,3922,2462,1419,public/custom-elements/cf-section.js,cf-section
+gallery,Gallery,cf03,gallery-03,f-statement,256,256,144,public/custom-elements/cf-section.js,cf-section
+gallery,Gallery,cf04,gallery-04,wrap f-gallery,2642,1745,1169,public/custom-elements/cf-section.js,cf-section
+journal,Journal,cf01,journal-01,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+journal,Journal,cf02,journal-02,master-intro wrap,287,375,224,public/custom-elements/cf-section.js,cf-section
+journal,Journal,cf03,journal-03,wrap,659,490,1169,public/custom-elements/cf-section.js,cf-section
+journal/heritage,Articolo del Journal,cf01,journal-heritage-01,g-hero,576,576,293,public/custom-elements/cf-section.js,cf-section
+journal/heritage,Articolo del Journal,cf02,journal-heritage-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+journal/heritage,Articolo del Journal,cf03,journal-heritage-03,e-reading journal-article,374,400,373,public/custom-elements/cf-section.js,cf-section
+press,Press & Recognition,cf01,press-01,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+press,Press & Recognition,cf02,press-02,master-intro wrap,287,375,249,public/custom-elements/cf-section.js,cf-section
+press,Press & Recognition,cf03,press-03,g-facts press-awards,188,229,154,public/custom-elements/cf-section.js,cf-section
+press,Press & Recognition,cf04,press-04,wrap master-press,1462,1620,1257,public/custom-elements/cf-section.js,cf-section
+contact,Contact & Getting Here,cf01,contact-01,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+contact,Contact & Getting Here,cf02,contact-02,master-intro wrap,287,287,200,public/custom-elements/cf-section.js,cf-section
+contact,Contact & Getting Here,cf03,contact-03,wrap contact-body,700,746,1269,public/custom-elements/cf-section.js,cf-section
+contact,Contact & Getting Here,cf04,contact-04,sub-cta,178,178,146,public/custom-elements/cf-section.js,cf-section
+contact,Contact & Getting Here,cf05,contact-05,wrap contact-form-section,641,635,628,public/custom-elements/cf-section.js,cf-section
+404,404,cf01,404-01,wrap error-layout,898,659,624,public/custom-elements/cf-section.js,cf-section
+journal/people,Journal — People,cf01,journal-people-01,g-hero,576,576,293,public/custom-elements/cf-section.js,cf-section
+journal/people,Journal — People,cf02,journal-people-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+journal/people,Journal — People,cf03,journal-people-03,e-reading journal-article,374,400,325,public/custom-elements/cf-section.js,cf-section
+journal/destination,Journal — Destination,cf01,journal-destination-01,g-hero,576,576,293,public/custom-elements/cf-section.js,cf-section
+journal/destination,Journal — Destination,cf02,journal-destination-02,sub-crumb wrap,56,56,42,public/custom-elements/cf-section.js,cf-section
+journal/destination,Journal — Destination,cf03,journal-destination-03,e-reading journal-article,374,400,325,public/custom-elements/cf-section.js,cf-section

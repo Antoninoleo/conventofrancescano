@@ -1,0 +1,707 @@
+{
+  "home": {
+    "title": "Homepage",
+    "sections": [
+      {
+        "key": "home-01",
+        "id": "cf01",
+        "label": "hero"
+      },
+      {
+        "key": "home-02",
+        "id": "cf02",
+        "label": "visual wrap"
+      },
+      {
+        "key": "home-03",
+        "id": "cf03",
+        "label": "recognition"
+      },
+      {
+        "key": "home-04",
+        "id": "cf04",
+        "label": "editorial wrap"
+      },
+      {
+        "key": "home-05",
+        "id": "cf05",
+        "label": "editorial reverse wrap"
+      },
+      {
+        "key": "home-06",
+        "id": "cf06",
+        "label": "rooms"
+      },
+      {
+        "key": "home-07",
+        "id": "cf07",
+        "label": "press-strip"
+      },
+      {
+        "key": "home-08",
+        "id": "cf08",
+        "label": "editorial wrap"
+      },
+      {
+        "key": "home-09",
+        "id": "cf09",
+        "label": "experiences"
+      },
+      {
+        "key": "home-10",
+        "id": "cf10",
+        "label": "gallery wrap"
+      },
+      {
+        "key": "home-11",
+        "id": "cf11",
+        "label": "roots"
+      },
+      {
+        "key": "home-12",
+        "id": "cf12",
+        "label": "journal wrap"
+      }
+    ]
+  },
+  "heritage": {
+    "title": "The Convent",
+    "sections": [
+      {
+        "key": "heritage-01",
+        "id": "cf01",
+        "label": "sub-hero"
+      },
+      {
+        "key": "heritage-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "heritage-03",
+        "id": "cf03",
+        "label": "wrap"
+      },
+      {
+        "key": "heritage-04",
+        "id": "cf04",
+        "label": "sub-cta"
+      }
+    ]
+  },
+  "heritage/history": {
+    "title": "History & Heritage",
+    "sections": [
+      {
+        "key": "heritage-history-01",
+        "id": "cf01",
+        "label": "long-editorial"
+      }
+    ]
+  },
+  "heritage/story": {
+    "title": "Our Story",
+    "sections": [
+      {
+        "key": "heritage-story-01",
+        "id": "cf01",
+        "label": "long-editorial"
+      }
+    ]
+  },
+  "heritage/architecture": {
+    "title": "Architecture & Spaces",
+    "sections": [
+      {
+        "key": "heritage-architecture-01",
+        "id": "cf01",
+        "label": "sub-hero"
+      },
+      {
+        "key": "heritage-architecture-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "heritage-architecture-03",
+        "id": "cf03",
+        "label": "wrap"
+      }
+    ]
+  },
+  "stay": {
+    "title": "Rooms & Suites",
+    "sections": [
+      {
+        "key": "stay-01",
+        "id": "cf01",
+        "label": "sub-hero"
+      },
+      {
+        "key": "stay-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "stay-03",
+        "id": "cf03",
+        "label": "wrap"
+      },
+      {
+        "key": "stay-04",
+        "id": "cf04",
+        "label": "sub-cta"
+      }
+    ]
+  },
+  "stay/suite-dell-abate": {
+    "title": "Suite dell’Abate",
+    "sections": [
+      {
+        "key": "stay-suite-dell-abate-01",
+        "id": "cf01",
+        "label": "room-mosaic"
+      },
+      {
+        "key": "stay-suite-dell-abate-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "stay-suite-dell-abate-03",
+        "id": "cf03",
+        "label": "room-detail wrap"
+      },
+      {
+        "key": "stay-suite-dell-abate-04",
+        "id": "cf04",
+        "label": "room-gallery wrap"
+      },
+      {
+        "key": "stay-suite-dell-abate-05",
+        "id": "cf05",
+        "label": "glance wrap"
+      },
+      {
+        "key": "stay-suite-dell-abate-06",
+        "id": "cf06",
+        "label": "room-booking wrap"
+      }
+    ]
+  },
+  "stay/junior-suite-del-priore": {
+    "title": "Junior Suite del Priore",
+    "sections": [
+      {
+        "key": "stay-junior-suite-del-priore-01",
+        "id": "cf01",
+        "label": "room-mosaic"
+      },
+      {
+        "key": "stay-junior-suite-del-priore-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "stay-junior-suite-del-priore-03",
+        "id": "cf03",
+        "label": "room-detail wrap"
+      },
+      {
+        "key": "stay-junior-suite-del-priore-04",
+        "id": "cf04",
+        "label": "room-gallery wrap"
+      },
+      {
+        "key": "stay-junior-suite-del-priore-05",
+        "id": "cf05",
+        "label": "glance wrap"
+      },
+      {
+        "key": "stay-junior-suite-del-priore-06",
+        "id": "cf06",
+        "label": "room-booking wrap"
+      }
+    ]
+  },
+  "stay/signature-affresco-room": {
+    "title": "Signature Affresco Room",
+    "sections": [
+      {
+        "key": "stay-signature-affresco-room-01",
+        "id": "cf01",
+        "label": "room-mosaic"
+      },
+      {
+        "key": "stay-signature-affresco-room-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "stay-signature-affresco-room-03",
+        "id": "cf03",
+        "label": "room-detail wrap"
+      },
+      {
+        "key": "stay-signature-affresco-room-04",
+        "id": "cf04",
+        "label": "room-gallery wrap"
+      },
+      {
+        "key": "stay-signature-affresco-room-05",
+        "id": "cf05",
+        "label": "glance wrap"
+      },
+      {
+        "key": "stay-signature-affresco-room-06",
+        "id": "cf06",
+        "label": "room-booking wrap"
+      }
+    ]
+  },
+  "stay/deluxe-rooms": {
+    "title": "Deluxe Rooms",
+    "sections": [
+      {
+        "key": "stay-deluxe-rooms-01",
+        "id": "cf01",
+        "label": "room-mosaic"
+      },
+      {
+        "key": "stay-deluxe-rooms-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "stay-deluxe-rooms-03",
+        "id": "cf03",
+        "label": "room-detail wrap"
+      },
+      {
+        "key": "stay-deluxe-rooms-04",
+        "id": "cf04",
+        "label": "room-gallery wrap"
+      },
+      {
+        "key": "stay-deluxe-rooms-05",
+        "id": "cf05",
+        "label": "glance wrap"
+      },
+      {
+        "key": "stay-deluxe-rooms-06",
+        "id": "cf06",
+        "label": "room-booking wrap"
+      }
+    ]
+  },
+  "stay/deluxe-campanaro": {
+    "title": "Deluxe Campanaro",
+    "sections": [
+      {
+        "key": "stay-deluxe-campanaro-01",
+        "id": "cf01",
+        "label": "room-mosaic"
+      },
+      {
+        "key": "stay-deluxe-campanaro-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "stay-deluxe-campanaro-03",
+        "id": "cf03",
+        "label": "room-detail wrap"
+      },
+      {
+        "key": "stay-deluxe-campanaro-04",
+        "id": "cf04",
+        "label": "room-gallery wrap"
+      },
+      {
+        "key": "stay-deluxe-campanaro-05",
+        "id": "cf05",
+        "label": "glance wrap"
+      },
+      {
+        "key": "stay-deluxe-campanaro-06",
+        "id": "cf06",
+        "label": "room-booking wrap"
+      }
+    ]
+  },
+  "dining": {
+    "title": "Dining",
+    "sections": [
+      {
+        "key": "dining-01",
+        "id": "cf01",
+        "label": "sub-hero"
+      },
+      {
+        "key": "dining-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "dining-03",
+        "id": "cf03",
+        "label": "wrap"
+      }
+    ]
+  },
+  "dining/regola": {
+    "title": "REGOLA (Night)",
+    "sections": [
+      {
+        "key": "dining-regola-01",
+        "id": "cf01",
+        "label": "g-hero"
+      },
+      {
+        "key": "dining-regola-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "dining-regola-03",
+        "id": "cf03",
+        "label": "g-intro wrap"
+      },
+      {
+        "key": "dining-regola-04",
+        "id": "cf04",
+        "label": "g-facts"
+      },
+      {
+        "key": "dining-regola-05",
+        "id": "cf05",
+        "label": "wrap"
+      },
+      {
+        "key": "dining-regola-06",
+        "id": "cf06",
+        "label": "g-night-cta"
+      }
+    ]
+  },
+  "dining/orto": {
+    "title": "ORTO (Day)",
+    "sections": [
+      {
+        "key": "dining-orto-01",
+        "id": "cf01",
+        "label": "g-hero"
+      },
+      {
+        "key": "dining-orto-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "dining-orto-03",
+        "id": "cf03",
+        "label": "g-intro wrap"
+      },
+      {
+        "key": "dining-orto-04",
+        "id": "cf04",
+        "label": "g-facts"
+      },
+      {
+        "key": "dining-orto-05",
+        "id": "cf05",
+        "label": "wrap"
+      },
+      {
+        "key": "dining-orto-06",
+        "id": "cf06",
+        "label": "sub-cta"
+      },
+      {
+        "key": "dining-orto-07",
+        "id": "cf07",
+        "label": "wrap g-cross"
+      }
+    ]
+  },
+  "experiences": {
+    "title": "Explore",
+    "sections": [
+      {
+        "key": "experiences-01",
+        "id": "cf01",
+        "label": "sub-hero"
+      },
+      {
+        "key": "experiences-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "experiences-03",
+        "id": "cf03",
+        "label": "wrap"
+      },
+      {
+        "key": "experiences-04",
+        "id": "cf04",
+        "label": "sub-cta"
+      }
+    ]
+  },
+  "experiences/curated": {
+    "title": "Curated Experiences",
+    "sections": [
+      {
+        "key": "experiences-curated-01",
+        "id": "cf01",
+        "label": "sub-hero"
+      },
+      {
+        "key": "experiences-curated-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "experiences-curated-03",
+        "id": "cf03",
+        "label": "wrap"
+      },
+      {
+        "key": "experiences-curated-04",
+        "id": "cf04",
+        "label": "sub-cta"
+      }
+    ]
+  },
+  "experiences/discover-cilento": {
+    "title": "Discover Cilento",
+    "sections": [
+      {
+        "key": "experiences-discover-cilento-01",
+        "id": "cf01",
+        "label": "long-editorial"
+      }
+    ]
+  },
+  "experiences/wellbeing": {
+    "title": "Wellbeing",
+    "sections": [
+      {
+        "key": "experiences-wellbeing-01",
+        "id": "cf01",
+        "label": "sub-hero"
+      },
+      {
+        "key": "experiences-wellbeing-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "experiences-wellbeing-03",
+        "id": "cf03",
+        "label": "wrap"
+      },
+      {
+        "key": "experiences-wellbeing-04",
+        "id": "cf04",
+        "label": "sub-cta"
+      }
+    ]
+  },
+  "weddings": {
+    "title": "Weddings & Events",
+    "sections": [
+      {
+        "key": "weddings-01",
+        "id": "cf01",
+        "label": "sub-hero"
+      },
+      {
+        "key": "weddings-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "weddings-03",
+        "id": "cf03",
+        "label": "wrap"
+      },
+      {
+        "key": "weddings-04",
+        "id": "cf04",
+        "label": "sub-cta"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Gallery",
+    "sections": [
+      {
+        "key": "gallery-01",
+        "id": "cf01",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "gallery-02",
+        "id": "cf02",
+        "label": "wrap f-gallery"
+      },
+      {
+        "key": "gallery-03",
+        "id": "cf03",
+        "label": "f-statement"
+      },
+      {
+        "key": "gallery-04",
+        "id": "cf04",
+        "label": "wrap f-gallery"
+      }
+    ]
+  },
+  "journal": {
+    "title": "Journal",
+    "sections": [
+      {
+        "key": "journal-01",
+        "id": "cf01",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "journal-02",
+        "id": "cf02",
+        "label": "master-intro wrap"
+      },
+      {
+        "key": "journal-03",
+        "id": "cf03",
+        "label": "wrap"
+      }
+    ]
+  },
+  "journal/heritage": {
+    "title": "Articolo del Journal",
+    "sections": [
+      {
+        "key": "journal-heritage-01",
+        "id": "cf01",
+        "label": "g-hero"
+      },
+      {
+        "key": "journal-heritage-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "journal-heritage-03",
+        "id": "cf03",
+        "label": "e-reading journal-article"
+      }
+    ]
+  },
+  "press": {
+    "title": "Press & Recognition",
+    "sections": [
+      {
+        "key": "press-01",
+        "id": "cf01",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "press-02",
+        "id": "cf02",
+        "label": "master-intro wrap"
+      },
+      {
+        "key": "press-03",
+        "id": "cf03",
+        "label": "g-facts press-awards"
+      },
+      {
+        "key": "press-04",
+        "id": "cf04",
+        "label": "wrap master-press"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact & Getting Here",
+    "sections": [
+      {
+        "key": "contact-01",
+        "id": "cf01",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "contact-02",
+        "id": "cf02",
+        "label": "master-intro wrap"
+      },
+      {
+        "key": "contact-03",
+        "id": "cf03",
+        "label": "wrap contact-body"
+      },
+      {
+        "key": "contact-04",
+        "id": "cf04",
+        "label": "sub-cta"
+      },
+      {
+        "key": "contact-05",
+        "id": "cf05",
+        "label": "wrap contact-form-section"
+      }
+    ]
+  },
+  "404": {
+    "title": "404",
+    "sections": [
+      {
+        "key": "404-01",
+        "id": "cf01",
+        "label": "wrap error-layout"
+      }
+    ]
+  },
+  "journal/people": {
+    "title": "Journal — People",
+    "sections": [
+      {
+        "key": "journal-people-01",
+        "id": "cf01",
+        "label": "g-hero"
+      },
+      {
+        "key": "journal-people-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "journal-people-03",
+        "id": "cf03",
+        "label": "e-reading journal-article"
+      }
+    ]
+  },
+  "journal/destination": {
+    "title": "Journal — Destination",
+    "sections": [
+      {
+        "key": "journal-destination-01",
+        "id": "cf01",
+        "label": "g-hero"
+      },
+      {
+        "key": "journal-destination-02",
+        "id": "cf02",
+        "label": "sub-crumb wrap"
+      },
+      {
+        "key": "journal-destination-03",
+        "id": "cf03",
+        "label": "e-reading journal-article"
+      }
+    ]
+  }
+}

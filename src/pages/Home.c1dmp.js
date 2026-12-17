@@ -1,10 +1,6 @@
-// API Reference: https://www.wix.com/velo/reference/api-overview/introduction
-// “Hello, World!” Example: https://learn-code.wix.com/en/article/hello-world
-
-$w.onReady(function () {
-    // Write your JavaScript here
-
-    // To select an element by ID use: $w('#elementID')
-
-    // Click 'Preview' to run your code
+// Convento Francescano — guarded migration. Runs only for the cf01…cf12
+// Custom Elements deliberately added in the Wix editor. Existing Home stays intact.
+import { wirePage } from 'public/cf-content.js';
+$w.onReady(async function () {
+  await wirePage($w, 'home', { header: false, footer: false });
 });

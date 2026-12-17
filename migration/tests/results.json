@@ -1,0 +1,206 @@
+{
+  "all_sections": {
+    "count": 116,
+    "images": 142,
+    "texts": 785,
+    "issues": []
+  },
+  "responsive": [
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "heroWidth": 1920,
+      "heroHeight": 810,
+      "sectionHeights": [
+        174,
+        810,
+        347,
+        142,
+        574,
+        574,
+        787,
+        161,
+        574,
+        713,
+        447,
+        221,
+        498,
+        445
+      ],
+      "overflow": []
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heroWidth": 1440,
+      "heroHeight": 684,
+      "sectionHeights": [
+        174,
+        684,
+        325,
+        142,
+        522,
+        522,
+        721,
+        161,
+        522,
+        669,
+        423,
+        221,
+        480,
+        445
+      ],
+      "overflow": []
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "heroWidth": 1280,
+      "heroHeight": 608,
+      "sectionHeights": [
+        174,
+        608,
+        300,
+        142,
+        518,
+        518,
+        662,
+        161,
+        518,
+        620,
+        396,
+        221,
+        466,
+        445
+      ],
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "heroWidth": 1024,
+      "heroHeight": 500,
+      "sectionHeights": [
+        174,
+        500,
+        262,
+        142,
+        429,
+        429,
+        557,
+        212,
+        429,
+        554,
+        357,
+        221,
+        463,
+        445
+      ],
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "heroWidth": 768,
+      "heroHeight": 500,
+      "sectionHeights": [
+        174,
+        500,
+        222,
+        142,
+        535,
+        458,
+        528,
+        212,
+        458,
+        507,
+        314,
+        221,
+        454,
+        445
+      ],
+      "overflow": []
+    },
+    {
+      "width": 430,
+      "scrollWidth": 430,
+      "heroWidth": 430,
+      "heroHeight": 573.328125,
+      "sectionHeights": [
+        80,
+        573,
+        200,
+        116,
+        664,
+        664,
+        722,
+        183,
+        664,
+        1221,
+        426,
+        220,
+        790,
+        791
+      ],
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "heroWidth": 390,
+      "heroHeight": 520,
+      "sectionHeights": [
+        80,
+        520,
+        184,
+        116,
+        661,
+        634,
+        692,
+        183,
+        634,
+        1141,
+        404,
+        220,
+        770,
+        791
+      ],
+      "overflow": []
+    },
+    {
+      "width": 360,
+      "scrollWidth": 360,
+      "heroWidth": 360,
+      "heroHeight": 480,
+      "sectionHeights": [
+        80,
+        480,
+        175,
+        116,
+        644,
+        644,
+        675,
+        183,
+        644,
+        1097,
+        432,
+        220,
+        759,
+        818
+      ],
+      "overflow": []
+    }
+  ],
+  "interactions": {
+    "carousel": true,
+    "route": true,
+    "gallery": true,
+    "filter": true,
+    "menu": true
+  },
+  "cms": {
+    "title": true,
+    "image": true
+  },
+  "pageErrors": []
+}

@@ -1,3 +1,9 @@
+# Aggiornamento conversione 1.0
+
+La vecchia procedura iframe riportata sotto rimane solo come storico. Per la versione a Custom Elements + CMS, segui [START_HERE.md](../../START_HERE.md) e [EDITOR_SETUP.md](EDITOR_SETUP.md).
+
+---
+
 # Convento Francescano — consegna per Wix Studio
 
 La base è l’HTML del pacchetto Mobile Master v1.3. La versione mobile segue le schermate consegnate; per la versione desktop si usano gli stili e la fotografia orizzontale presenti nell’archivio, che non include il Desktop Master v1.6 separato. La lingua dei contenuti rimane l’inglese del riferimento.
