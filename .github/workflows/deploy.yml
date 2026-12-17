@@ -29,6 +29,9 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: actions/configure-pages@v5
+        with:
+          # Enable GitHub Pages on first run (source = GitHub Actions).
+          enablement: true
 
       # The site is plain static HTML/CSS/JS with relative asset paths,
       # so "build" is just a copy of site/ into the deploy directory.
